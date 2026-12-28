@@ -57,6 +57,21 @@ problem it creates and the speed it provides. Always end with
 accountability staying human — the named reviewer owns every merged
 change.
 
+## How Scandinavian Dev helps
+
+Prose, not a sales pitch: explain how the subject is already a part of
+what we deliver. Either describe how it is woven into one of the
+offerings (for example: threat modeling is a module of the Product
+Security Engineering Training), or how we help a team adopt the practice
+end to end (embedded in a workshop, an exercise or an assessment). Name
+the concrete deliverable — the trained team, the rehearsed plan, the
+maturity report — so the reader knows what working with us produces.
+
+The layouts do the rest automatically: every slug listed in `offerings`
+is rendered as a card below this section, and the article appears in the
+"From the knowledge bank" grid on those offering pages. Keep this
+section about the how and the outcome; the cards carry the what.
+
 ## The bottom line
 
 Sum up the practice in two or three sentences and connect it to the
