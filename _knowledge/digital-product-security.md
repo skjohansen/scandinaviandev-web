@@ -133,16 +133,17 @@ the practice running at that speed:
 
 Digital product security is not something we pitch alongside our
 services — it is the spine of them. In Product Security Engineering
-Training, lifecycle ownership is the through-line: your team leaves with
-a trained security champion per squad, a threat-model diagram of their
-own product, and a pull-request checklist they already use, so design-
-time security decisions keep happening after we leave. In Security Due
+Training, lifecycle ownership is the through-line: your engineers leave
+with a security champion trained on their own product, a threat-model
+diagram of their real architecture, and a pull-request checklist they
+already use, so design-time security decisions keep happening after we
+leave. The Security Champions programme carries the practice between
+engagements, giving each team a trained peer who keeps the bar up and
+revisits the diagram when the design changes. And in Security Due
 Diligence, we assess the product end to end — architecture, supply
 chain, pipeline and operations — and deliver a maturity report that
 names the owner for each finding, so the result is a prioritised plan,
-not a PDF. And when an SME needs the owner itself, a fractional
-engagement embeds the practice directly: we sit in your design reviews
-and pull requests until the team can carry it alone.
+not a PDF.
 
 ## The bottom line
 
