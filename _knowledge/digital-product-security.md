@@ -132,18 +132,19 @@ the practice running at that speed:
 ## How Scandinavian Dev helps
 
 Digital product security is not something we pitch alongside our
-services — it is the spine of them. In Product Security Engineering
-Training, lifecycle ownership is the through-line: your engineers leave
-with a security champion trained on their own product, a threat-model
-diagram of their real architecture, and a pull-request checklist they
-already use, so design-time security decisions keep happening after we
-leave. The Security Champions programme carries the practice between
-engagements, giving each team a trained peer who keeps the bar up and
-revisits the diagram when the design changes. And in Security Due
-Diligence, we assess the product end to end — architecture, supply
-chain, pipeline and operations — and deliver a maturity report that
-names the owner for each finding, so the result is a prioritised plan,
-not a PDF.
+services — it is the spine of them. In
+[Product Security Engineering Training](/offerings/product-security-engineering/),
+lifecycle ownership is the through-line: your engineers leave with a
+security champion trained on their own product, a threat-model diagram
+of their real architecture, and a pull-request checklist they already
+use, so design-time security decisions keep happening after we leave.
+The [Security Champions programme](/offerings/security-champions/)
+carries the practice between engagements, giving each team a trained
+peer who keeps the bar up and revisits the diagram when the design
+changes. And in [Security Due Diligence](/offerings/security-due-diligence/),
+we assess the product end to end — architecture, supply chain,
+pipeline and operations — and deliver a maturity report that names the
+owner for each finding, so the result is a prioritised plan, not a PDF.
 
 ## The bottom line
 
